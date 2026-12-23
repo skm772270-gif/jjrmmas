@@ -1,0 +1,10 @@
+{
+  "name": "jjrmmas-online",
+  "version": "1.0.0",
+  "description": "JJRMMAS Friends Online Website - accounts, friend requests, group chat, private chat, memories",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}
